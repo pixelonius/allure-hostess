@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "about": "About Us",
+    "models": "Models",
+    "events": "Events",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "Elegance. Refinement. Presence.",
+    "subtitle": "Premium hostess agency in Bucharest"
+  },
+  "about": {
+    "title": "About Us",
+    "description": "Allure Hostess is a premium hostess agency based in Bucharest, dedicated to delivering impeccable hospitality and representation services. With a hand-picked ensemble of charismatic, refined hostesses, we bring elegance and distinction to every event.",
+    "servicesTitle": "Our Services",
+    "services": {
+      "eventHostesses": {
+        "title": "Event Hostesses",
+        "description": "Elegant presence and professionalism for conferences, galas, and top corporate events."
+      },
+      "promoModels": {
+        "title": "Promo Models",
+        "description": "High-impact visual representation for brand campaigns, product launches, and activations."
+      },
+      "vipHospitality": {
+        "title": "VIP Hospitality",
+        "description": "Personalized hospitality services for distinguished guests and exclusive private events."
+      },
+      "brandAmbassadors": {
+        "title": "Brand Ambassadors",
+        "description": "Our hostesses embody your brand's values and image with grace and authenticity."
+      }
+    }
+  },
+  "models": {
+    "title": "Our Team",
+    "subtitle": "Hand-picked for elegance, poise, and charisma"
+  },
+  "events": {
+    "title": "Events",
+    "subtitle": "Memorable moments created with professionalism"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's create something extraordinary together",
+    "phone": "Phone",
+    "email": "Email",
+    "social": "Social Media"
+  },
+  "footer": {
+    "tagline": "Elegance in every detail",
+    "links": "Quick Links",
+    "social": "Social Media",
+    "copyright": "© 2026 Allure Hostess. All rights reserved."
+  }
+}

@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #FAF8F5;
+  --color-cream-dark: #F5F0EA;
+  --color-charcoal: #1A1A1A;
+  --color-gold: #C4A86B;
+  --color-gold-light: #D4BE8B;
+  --font-serif: var(--font-cormorant);
+  --font-sans: var(--font-montserrat);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.tracking-elegant {
+  letter-spacing: 0.15em;
+}
+
+.tracking-wide-elegant {
+  letter-spacing: 0.25em;
+}
+
+@keyframes carousel-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.animate-carousel {
+  animation: carousel-scroll var(--carousel-duration, 40s) linear infinite;
+}

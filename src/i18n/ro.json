@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "about": "Despre Noi",
+    "models": "Modele",
+    "events": "Evenimente",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "Eleganță. Rafinament. Prezență.",
+    "subtitle": "Agenție premium de hostess în București"
+  },
+  "about": {
+    "title": "Despre Noi",
+    "description": "Allure Hostess este o agenție premium de hostess cu sediul în București, dedicată furnizării de servicii impecabile de ospitalitate și reprezentare. Cu o echipă atent selecționată de hostesse carismatice și rafinate, aducem eleganță și distincție fiecărui eveniment.",
+    "servicesTitle": "Serviciile Noastre",
+    "services": {
+      "eventHostesses": {
+        "title": "Hostess Evenimente",
+        "description": "Prezență elegantă și profesionalism pentru conferințe, gale și evenimente corporate de top."
+      },
+      "promoModels": {
+        "title": "Modele Promoționale",
+        "description": "Reprezentare vizuală de impact pentru campanii de brand, lansări de produse și activări."
+      },
+      "vipHospitality": {
+        "title": "Ospitalitate VIP",
+        "description": "Servicii de ospitalitate personalizate pentru oaspeți distinși și evenimente private exclusive."
+      },
+      "brandAmbassadors": {
+        "title": "Ambasadori de Brand",
+        "description": "Ambasadoare dedicate care întruchipează valorile și imaginea brandului dumneavoastră cu grație și autenticitate."
+      }
+    }
+  },
+  "models": {
+    "title": "Echipa Noastră",
+    "subtitle": "Selectate cu atenție pentru eleganță, rafinament și carisma"
+  },
+  "events": {
+    "title": "Evenimente",
+    "subtitle": "Momente memorabile create cu profesionalism"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Pentru o experienta extraordinara",
+    "phone": "Telefon",
+    "email": "Email",
+    "social": "Social Media"
+  },
+  "footer": {
+    "tagline": "Eleganță în fiecare detaliu",
+    "links": "Linkuri Rapide",
+    "social": "Social Media",
+    "copyright": "© 2026 Allure Hostess. Toate drepturile rezervate."
+  }
+}

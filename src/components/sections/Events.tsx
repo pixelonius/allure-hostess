@@ -14,7 +14,7 @@ export default function Events() {
       <div className="mx-auto max-w-7xl px-6">
         <SectionReveal>
           <div className="text-center">
-            <h2 className="font-serif text-4xl font-light tracking-elegant text-charcoal md:text-5xl">
+            <h2 className="font-serif text-3xl font-light tracking-elegant text-charcoal sm:text-4xl md:text-5xl">
               {t("events.title")}
             </h2>
             <div className="mt-4 mx-auto h-px w-12 bg-gold" />

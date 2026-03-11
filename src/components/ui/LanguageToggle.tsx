@@ -10,7 +10,7 @@ export default function LanguageToggle() {
     <div className="relative flex items-center rounded-full bg-charcoal/10 p-0.5 text-sm font-medium">
       <button
         onClick={() => setLang("ro")}
-        className={`relative z-10 rounded-full px-3 py-1 transition-colors ${
+        className={`relative z-10 rounded-full px-4 py-1.5 transition-colors ${
           lang === "ro" ? "text-cream" : "text-charcoal"
         }`}
       >
@@ -18,7 +18,7 @@ export default function LanguageToggle() {
       </button>
       <button
         onClick={() => setLang("en")}
-        className={`relative z-10 rounded-full px-3 py-1 transition-colors ${
+        className={`relative z-10 rounded-full px-4 py-1.5 transition-colors ${
           lang === "en" ? "text-cream" : "text-charcoal"
         }`}
       >

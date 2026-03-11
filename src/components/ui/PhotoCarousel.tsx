@@ -143,7 +143,7 @@ export default function PhotoCarousel({ photos }: PhotoCarouselProps) {
           {[...displayPhotos, ...displayPhotos].map((src, i) => (
             <div
               key={i}
-              className="relative h-80 w-56 flex-shrink-0 cursor-pointer overflow-hidden rounded-sm"
+              className="relative h-64 w-44 sm:h-80 sm:w-56 flex-shrink-0 cursor-pointer overflow-hidden rounded-sm"
               onClick={() => setLightboxIndex(i % displayPhotos.length)}
             >
               {src.startsWith("/images/") ? (

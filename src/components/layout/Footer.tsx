@@ -8,7 +8,7 @@ export default function Footer() {
   return (
     <footer className="bg-charcoal text-cream">
       <div className="mx-auto max-w-7xl px-6 py-16">
-        <div className="grid gap-12 md:grid-cols-3">
+        <div className="grid gap-8 md:gap-12 md:grid-cols-3">
           {/* Logo + tagline */}
           <div>
             <h3 className="font-serif text-2xl font-semibold tracking-elegant">

@@ -39,7 +39,7 @@ export default function Navbar() {
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
           {/* Logo */}
-          <a href="#" className="font-serif text-2xl font-semibold tracking-elegant text-charcoal">
+          <a href="#" className="font-serif text-xl sm:text-2xl font-semibold tracking-elegant text-charcoal">
             Allure Hostess
           </a>
 

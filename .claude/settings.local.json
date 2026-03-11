@@ -4,7 +4,12 @@
       "Bash(npm run build 2>&1)",
       "Bash(npx next build 2>&1)",
       "Bash(npm run lint 2>&1)",
-      "Bash(pkill -f \"next\" 2>/dev/null; rm -f /workspace/.next/dev/lock; echo \"done\")"
+      "Bash(pkill -f \"next\" 2>/dev/null; rm -f /workspace/.next/dev/lock; echo \"done\")",
+      "Bash(cd \"C:/Users/Lenovo/Desktop/Code/allure-hostess\" && npm run build 2>&1 | tail -20)",
+      "Bash(cd \"C:/Users/Lenovo/Desktop/Code/allure-hostess\" && rm -rf .next)",
+      "Bash(cd \"C:/Users/Lenovo/Desktop/Code/allure-hostess\" && npm run build 2>&1 | tail -15)",
+      "Bash(cd \"C:/Users/Lenovo/Desktop/Code/allure-hostess\" && npm run build 2>&1 | tail -10)",
+      "Bash(cd \"C:/Users/Lenovo/Desktop/Code/allure-hostess\" && npm run build 2>&1 | tail -5)"
     ]
   }
 }

@@ -11,7 +11,7 @@ export default function Contact() {
       <div className="mx-auto max-w-7xl px-6">
         <SectionReveal>
           <div className="text-center">
-            <h2 className="font-serif text-4xl font-light tracking-elegant md:text-5xl">
+            <h2 className="font-serif text-3xl font-light tracking-elegant sm:text-4xl md:text-5xl">
               {t("contact.title")}
             </h2>
             <div className="mt-4 mx-auto h-px w-12 bg-gold" />
@@ -28,7 +28,7 @@ export default function Contact() {
             </h3>
             <a
               href="tel:+40769646760"
-              className="mt-3 block font-serif text-2xl transition-colors hover:text-gold"
+              className="mt-3 block font-serif text-lg sm:text-2xl transition-colors hover:text-gold break-all sm:break-normal"
             >
               +40 769 646 760
             </a>
@@ -39,10 +39,10 @@ export default function Contact() {
               {t("contact.email")}
             </h3>
             <a
-              href="mailto:contact@allurehostess.ro"
-              className="mt-3 block font-serif text-2xl transition-colors hover:text-gold"
+              href="mailto:mihaela@allurehostess.ro"
+              className="mt-3 block font-serif text-lg sm:text-2xl transition-colors hover:text-gold break-all sm:break-normal"
             >
-              contact@allurehostess.ro
+              mihaela@allurehostess.ro
             </a>
           </SectionReveal>
 

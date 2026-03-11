@@ -20,9 +20,9 @@ export default function About() {
         <SectionReveal>
           <div className="grid items-center gap-12 md:grid-cols-2">
             {/* Image */}
-            <div className="aspect-[4/5] overflow-hidden rounded-sm">
+            <div className="aspect-[3/2] overflow-hidden rounded-sm">
               <Image
-                src="/images/hero/banner.jpeg"
+                src="/images/models/model-9.jpeg"
                 alt="Allure Hostess"
                 width={800}
                 height={1000}
@@ -32,7 +32,7 @@ export default function About() {
 
             {/* Text */}
             <div>
-              <h2 className="font-serif text-4xl font-light tracking-elegant text-charcoal md:text-5xl">
+              <h2 className="font-serif text-3xl font-light tracking-elegant text-charcoal sm:text-4xl md:text-5xl">
                 {t("about.title")}
               </h2>
               <div className="mt-4 h-px w-12 bg-gold" />
